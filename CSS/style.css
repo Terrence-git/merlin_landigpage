@@ -1,0 +1,13 @@
+button  {
+                background-color:black;
+                color:beige;
+                padding: 3px;
+
+                
+            }
+            .generalstyle{
+                background-color: rgb(255, 0, 13);
+                border-radius: 5px;
+                padding: 10px;
+                color: black;
+            }
